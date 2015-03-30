@@ -1,6 +1,6 @@
 #summary Overview of the parallax-layer-concept
 
-= Parallax-Scrolling =
+## Parallax-Scrolling
 
 Each level is designed to allow parallax-scrolling. Therefore the background-tag includes the parallax-child-tags. Each one defines a width and height and each content placed inside will be scrolled based on the position of the view inside the level.
 The bigger a parallax-layer is, the faster the content will be scrolled when moving the view inside the level and the closer to the viewer the content will appear to be.
@@ -11,5 +11,5 @@ To visualize the concept, see the lower image. The blue frame represents the lev
 
 ![](https://github.com/BlueCobold/forenprojekt/blob/master/Concepts/graphical/parallax.gif)
 
-== Note ==
+## Note
 In order not to display empty borders on any side of the view, each layer must have at least a size as big as the maximum supported resolution of the game, which is 1920x1080.
