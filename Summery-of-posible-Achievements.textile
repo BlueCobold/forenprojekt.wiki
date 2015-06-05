@@ -1,10 +1,10 @@
-* Treffe X Ziele in Folge (z.B. 3, 5, 7) benötigt aber Level die dieses auch Ermöglichen
-* Treffe X BounusZiele in Folge (z.B. 3, 5, 7) benötigt aber Level die dieses auch Ermöglichen
+* Triff X Ziele in Folge (z.B. 3, 5, 7) benötigt aber Level die dieses auch ermöglichen
+* Triff X BounusZiele in Folge (z.B. 3, 5, 7) benötigt aber Level die dieses auch ermöglichen
 * Gewinne X Level ohne Ballverlust (z.B. 3, 7, 15)
 * Spiele ein Level in Time-Attack-Mode für mindestens X Minuten (z.B. 3, 6, 10)
-* Verdiene X Coins in Summe(z.B. 5000, 20000, 100000) (in Summer Verdient)
+* Verdiene X Coins in Summe(z.B. 5000, 20000, 100000) (in Summe verdient)
 * Besitze X Coins in "Bar"(z.B. 1000, 10000, 50000)
-* Gebe X Coins aus (z.B. 1000, 10000, 100000)
+* Gib X Coins aus (z.B. 1000, 10000, 100000)
 * Schalte X Level frei (z.B. maxLevelx0.25, maxLevelx0.5, maxLevel)
 * Beende ein Level in unter X Secunden (z.B. 30, 15, 10)
 * Kaufe X Extra-Ball-Goody's (z.B. 10, 25, 50)
@@ -14,7 +14,7 @@
 * Erreiche X Level mit mindestens einem Stern (z.B. maxLevelx0.25, maxLevelx0.5, maxLevel)
 * Erreiche X Level mit mindestens zwei Stern (z.B. maxLevelx0.25, maxLevelx0.5, maxLevel)
 * Erreiche X Level mit mindestens drei Stern (z.B. maxLevelx0.25, maxLevelx0.5, maxLevel)
-* Sammele X Sterne (z.B. maxSternex0.25, maxSternex0.5, maxSterne)
+* Sammle X Sterne (z.B. maxSternex0.25, maxSternex0.5, maxSterne)
 * Verliere X Bälle (z.B. 50, 100, 250)
 * Treffe X Ziele unter Wirkung der Extra Schwerkraft (z.B. 20, 60, 120)
 * Treffe X BonusZiele unter Wirkung der Extra Schwerkraft (z.B. 10, 30, 60)
