@@ -10,3 +10,4 @@
 * loose a level
 * input a letter
 * wall destroyed
+* two walls crush the ball
